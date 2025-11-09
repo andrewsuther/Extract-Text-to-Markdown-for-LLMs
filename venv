@@ -1,0 +1,7 @@
+<script>start("/Users/andrewsuther/Desktop/Docling/.venv/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("bin","bin",1,416,"416 B",1744298378,"4/10/25, 10:19:38 AM");</script>
+<script>addRow("include","include",1,96,"96 B",1744298256,"4/10/25, 10:17:36 AM");</script>
+<script>addRow("lib","lib",1,96,"96 B",1744298566,"4/10/25, 10:22:46 AM");</script>
+<script>addRow(".gitignore",".gitignore",0,69,"69 B",1744298250,"4/10/25, 10:17:30 AM");</script>
+<script>addRow("pyvenv.cfg","pyvenv.cfg",0,310,"310 B",1744298250,"4/10/25, 10:17:30 AM");</script>
