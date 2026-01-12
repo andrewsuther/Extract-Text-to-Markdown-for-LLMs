@@ -1,3 +1,26 @@
-Docling/docling/
-Docling/docling/
-Docling/docling/
+# Docling source directory
+Docling/
+
+# Virtual environment
+.venv/
+
+# Sample PDFs and converted outputs (private)
+ColdStartProblem.md
+ColdStartProblem.pdf
+prompt engineering for LLMs.md
+Prompt engineering for LLMs.md
+promptengineering.pdf
+ThinkingStrategically.pdf
+UBS - Bear market guidebook.pdf
+UBS Bear Market Guidebook.md
+
+# Output files
+output.md
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
