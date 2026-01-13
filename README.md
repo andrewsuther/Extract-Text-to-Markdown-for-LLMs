@@ -381,9 +381,10 @@ Planned improvements include:
 
 ### 4. Optional Advanced Path
 - Hooks for users who want to integrate with:
-  - embeddings
+  - embeddings... or Recursive Language Models approach to reinvent this workflow without the constraints of RAG and chunking
   - RAG pipelines
   - note-taking tools like Obsidian or Notion
+
 
 ---
 
