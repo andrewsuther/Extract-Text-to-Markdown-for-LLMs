@@ -1,4 +1,4 @@
-# Docling OCR - PDF to Text Converter
+# Docling OCR - PDF to AI ready text you can work with Converter
 
 A simple tool that converts PDF books and documents into clean, readable text files. Perfect for extracting content from PDFs to use in note-taking apps, ChatGPT, or anywhere else you need plain text.
 
@@ -333,6 +333,65 @@ This tool is built using **Docling**, a powerful PDF understanding library creat
 **Created by:** [@andrewsuther](https://github.com/andrewsuther)
 
 For advanced users who want to explore more features (progress tracking, JSON export, batch processing), check out the [Docling documentation](https://ds4sd.github.io/docling/).
+
+---
+
+## Rule of Thumb
+
+Rule of thumb: if the document is longer than ~30 pages or you need precise answers, split it into chunks. Large PDFs work best when treated as a searchable library, not a single prompt.
+
+## Learnings
+
+Building this tool clarified a key insight:
+
+- **PDF → Markdown is necessary but not sufficient for AI use at scale.**
+- Large documents exceed an AI’s working memory, which leads to vague or incomplete answers if treated as a single block of text.
+
+What works reliably is a staged workflow:
+
+> **convert → chunk + search → ask targeted questions → get grounded answers**
+
+This project currently focuses on the **hardest and most failure-prone step**: converting PDFs (including scanned books) into clean, structured Markdown that downstream tools can reliably use.
+
+---
+
+## Next Steps
+
+The goal is to evolve this from a simple converter into a **practical, AI-ready document workflow**, while keeping things simple and local-first.
+
+Planned improvements include:
+
+### 1. Automatic Chunking
+- Split Markdown output by headings and sections
+- Generate:
+  - a `chunks/` directory (one file per section)
+  - an `index.json` file with metadata (chapter, title, order, source pages)
+
+### 2. Basic Local Search
+- Lightweight keyword search across chunks
+- Enables finding the *right section first* before involving AI
+- No vector database required
+
+### 3. AI Usage Guide
+- Clear guidance on how to use large documents with AI effectively
+- Includes:
+  - chapter-specific prompting examples  
+  - retrieval-first prompts (“Here’s the relevant section…”)  
+  - progressive summarization (section → chapter → book map)
+
+### 4. Optional Advanced Path
+- Hooks for users who want to integrate with:
+  - embeddings
+  - RAG pipelines
+  - note-taking tools like Obsidian or Notion
+
+---
+
+### Project Philosophy
+
+This project aims to stay **simple, transparent, and local-first**.
+
+The focus is not “magic AI,” but on producing **clean inputs and predictable workflows** so AI tools behave consistently and accurately.
 
 ---
 
